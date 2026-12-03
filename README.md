@@ -1,8 +1,5 @@
 <div align="center">
   <h1>IAKOVYT / AI-assisted creator</h1>
-  <p>Browser extensions · Windows tools · Roblox prototypes</p>
-  <img src="toolkit.svg" width="510" alt="Projects and tools: Chrome, Windows, Roblox, ChatGPT, Git and GitHub" />
-  <br /><br />
   <img src="ChatGPT-Console.gif" width="720" alt="Animated terminal with two ASCII hands and a rotating ChatGPT logo" />
 </div>
 
