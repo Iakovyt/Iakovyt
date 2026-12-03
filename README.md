@@ -8,7 +8,6 @@
 | Project | What it does |
 | :--- | :--- |
 | [Yandex-Music-UnCensored](https://github.com/Iakovyt/Yandex-Music-UnCensored) | Chrome extension with an adaptive music-player interface and catalog integration. |
-| [Yandex-Music-UnCensored Desktop](https://github.com/Iakovyt/Yandex-Music-UnCensored-Desktop) | Experimental Windows modification with customizable player themes. |
 | [Yandex-Music-UnCensored Data](https://github.com/Iakovyt/Yandex-Music-UnCensored-Data) | Independent structured track index and data-validation tools. |
 | [FN](https://github.com/Iakovyt/FN) | Compact Windows control center for Zapret and a local Telegram proxy. |
 
