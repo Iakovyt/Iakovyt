@@ -11,16 +11,6 @@
 | [Yandex-Music-UnCensored Data](https://github.com/Iakovyt/Yandex-Music-UnCensored-Data) | Independent structured track index and data-validation tools. |
 | [FN](https://github.com/Iakovyt/FN) | Compact Windows control center for Zapret and a local Telegram proxy. |
 
-## Support my work
-
-If you enjoy my projects and want to support their development, you can do so on DonationAlerts. Thank you!
-
-<div align="center">
-  <a href="https://www.donationalerts.com/r/iakovyt"><img src="donation-qr.png" width="132" alt="Scan to support Iakovyt on DonationAlerts" /></a>
-  <br />
-  <a href="https://www.donationalerts.com/r/iakovyt"><b>Support on DonationAlerts ↗</b></a>
-</div>
-
 <div align="center">
   <sub>4 featured public repositories · Always experimenting</sub>
   <br />
